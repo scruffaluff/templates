@@ -45,9 +45,9 @@ The generated `justfile` provides the following recipes for development.
 
 Every generated project configures the following tools for development usage.
 
-- [CMake](https://cmake.org): Cross-platform build system.
 - [Clang Format](https://clang.llvm.org/docs/ClangFormat.html): Code formatter.
 - [Clang Tidy](https://clang.llvm.org/extra/clang-tidy): Static analyzer.
+- [CMake](https://cmake.org): Cross-platform build system.
 - [Conan](https://conan.io): C/C++ package manager.
 - [Prettier](https://prettier.io): Code formatter for JSON, Markdown, and YAML
   files.

@@ -47,14 +47,14 @@ Every generated project configures the following tools for development usage.
 
 - [Coverage](https://coverage.readthedocs.io/en/coverage-5.0.3): Test coverage
   measurer.
-- [Zensical](https://zensical.org): Documentation static site generator.
 - [Ruff](https://docs.astral.sh/ruff): Code linter.
+- [Prettier](https://prettier.io): Code formatter for JSON, Markdown, and YAML
+  files.
 - [Pytest](https://docs.pytest.org): Testing framework.
 - [Tox](https://tox.readthedocs.io): Test automator.
 - [Ty](https://docs.astral.sh/ty): Static type checker.
 - [Uv](https://docs.astral.sh/uv): Dependency manager and packager.
-- [Prettier](https://prettier.io): Code formatter for JSON, Markdown, and YAML
-  files.
+- [Zensical](https://zensical.org): Documentation static site generator.
 
 IDE debugger configurations for VS Code (`.vscode/launch.json`) and Zed
 (`.zed/debug.json`) are included.

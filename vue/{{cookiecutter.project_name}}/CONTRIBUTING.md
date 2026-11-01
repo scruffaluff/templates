@@ -28,8 +28,8 @@ The `justfile` provides the following recipes for development.
 This project configures the following tools for development usage.
 
 - [ESLint](https://eslint.org): JavaScript and TypeScript linter.
-- [Pnpm](https://pnpm.io): Fast, disk space efficient package manager.
 - [Playwright](https://playwright.dev): End-to-end testing framework.
+- [Pnpm](https://pnpm.io): Fast, disk space efficient package manager.
 - [Prettier](https://prettier.io): Code and configuration file formatter.
 - [Vite](https://vitejs.dev): Fast build tool and dev server.
 - [Vitest](https://vitest.dev): Next generation testing framework.
