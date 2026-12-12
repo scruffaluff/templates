@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
 if TYPE_CHECKING:
-    from collections.abc import Iterator, Sequence
+    from collections.abc import Generator, Iterator, Sequence
     from re import Match
     from subprocess import CompletedProcess
 
@@ -18,7 +18,7 @@ if TYPE_CHECKING:
 
 
 @contextlib.contextmanager
-def chdir(dest_dir: Path) -> Iterator[None]:
+def chdir(dest_dir: Path) -> Generator[None]:
     """Context manager for changing the current working directory.
 
     Args:
